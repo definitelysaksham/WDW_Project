@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Flipkart Online Shopping</title>
+  <link rel="stylesheet" href="style.css">
+
 </head>
 <body>
   <header id="home">
@@ -17,55 +19,113 @@
     <a href="#seller">Become a Seller</a>
     <a href="#cart">Cart</a>
   </header>
+
   <nav aria-label="Product categories">
     <ul>
-      <li><a href="#grocery">Grocery</a></li><li><a href="#mobiles">Mobiles</a></li>
-      <li><a href="#fashion">Fashion</a></li><li><a href="#electronics">Electronics</a></li>
-      <li><a href="#home-products">Home</a></li><li><a href="#appliances">Appliances</a></li>
+      <li><a href="#grocery">Grocery</a></li>
+      <li><a href="#mobiles">Mobiles</a></li>
+      <li><a href="#fashion">Fashion</a></li>
+      <li><a href="#electronics">Electronics</a></li>
+      <li><a href="#home-products">Home</a></li>
+      <li><a href="#appliances">Appliances</a></li>
     </ul>
   </nav>
+
   <main>
     <section class="banner">
       <h1>Big Saving Days</h1>
       <p>Find everyday favourites at great prices.</p>
       <a href="#products">Shop now</a>
     </section>
+
     <section id="products">
       <h2>Top deals for you</h2>
       <div class="product-grid">
         <article class="product-card" id="mobiles">
           <div class="product-picture" aria-hidden="true">📱</div>
-          <h3>Smartphone</h3><p>Large display and long battery life</p>
-          <p><strong>₹12,999</strong> <del>₹16,999</del></p><a href="#checkout">Add to Cart</a>
+          <h3>Smartphone</h3>
+          <p>Large display and long battery life</p>
+          <p><strong>₹12,999</strong> <del>₹16,999</del></p>
+          <a href="#checkout">Add to Cart</a>
         </article>
         <article class="product-card" id="electronics">
           <div class="product-picture" aria-hidden="true">💻</div>
-          <h3>Everyday Laptop</h3><p>Ready for study and work</p>
-          <p><strong>₹39,999</strong> <del>₹47,999</del></p><a href="#checkout">Add to Cart</a>
+          <h3>Everyday Laptop</h3>
+          <p>Ready for study and work</p>
+          <p><strong>₹39,999</strong> <del>₹47,999</del></p>
+          <a href="#checkout">Add to Cart</a>
         </article>
         <article class="product-card">
           <div class="product-picture" aria-hidden="true">🎧</div>
-          <h3>Wireless Earbuds</h3><p>Comfortable sound for every day</p>
-          <p><strong>₹1,499</strong> <del>₹2,499</del></p><a href="#checkout">Add to Cart</a>
+          <h3>Wireless Earbuds</h3>
+          <p>Comfortable sound for every day</p>
+          <p><strong>₹1,499</strong> <del>₹2,499</del></p>
+          <a href="#checkout">Add to Cart</a>
         </article>
         <article class="product-card" id="fashion">
           <div class="product-picture" aria-hidden="true">👟</div>
-          <h3>Casual Shoes</h3><p>Lightweight shoes for daily wear</p>
-          <p><strong>₹999</strong> <del>₹1,499</del></p><a href="#checkout">Add to Cart</a>
+          <h3>Casual Shoes</h3>
+          <p>Lightweight shoes for daily wear</p>
+          <p><strong>₹999</strong> <del>₹1,499</del></p>
+          <a href="#checkout">Add to Cart</a>
         </article>
         <article class="product-card" id="home-products">
           <div class="product-picture" aria-hidden="true">☕</div>
-          <h3>Travel Mug</h3><p>A handy mug for home and travel</p>
-          <p><strong>₹399</strong> <del>₹599</del></p><a href="#checkout">Add to Cart</a>
+          <h3>Travel Mug</h3>
+          <p>A handy mug for home and travel</p>
+          <p><strong>₹399</strong> <del>₹599</del></p>
+          <a href="#checkout">Add to Cart</a>
         </article>
         <article class="product-card" id="appliances">
           <div class="product-picture" aria-hidden="true">⌚</div>
-          <h3>Classic Watch</h3><p>A simple style for every day</p>
-          <p><strong>₹1,799</strong> <del>₹2,499</del></p><a href="#checkout">Add to Cart</a>
+          <h3>Classic Watch</h3>
+          <p>A simple style for every day</p>
+          <p><strong>₹1,799</strong> <del>₹2,499</del></p>
+          <a href="#checkout">Add to Cart</a>
         </article>
       </div>
     </section>
+
+    <section id="grocery">
+      <h2>Grocery and daily needs</h2>
+      <p>Browse snacks, pantry items, and home essentials.</p>
+      <a href="#products">See today's deals</a>
+    </section>
+
+    <section id="cart">
+      <h2>Your Cart</h2>
+      <p>Choose a product below to continue with your order.</p>
+    </section>
+
+    <section id="checkout">
+      <h2>Checkout</h2>
+      <form action="#checkout-message" method="get">
+        <fieldset>
+          <legend>Order details</legend>
+          <p><label for="customer-name">Name</label><br><input id="customer-name" name="name" required></p>
+          <p><label for="customer-email">Email</label><br><input type="email" id="customer-email" name="email" required></p>
+          <p><label for="product">Product</label><br>
+            <select id="product" name="product" required>
+              <option value="" selected disabled>Select a product</option>
+              <option>Smartphone</option><option>Everyday Laptop</option><option>Wireless Earbuds</option>
+              <option>Casual Shoes</option><option>Travel Mug</option><option>Classic Watch</option>
+            </select>
+          </p>
+          <p><label for="quantity">Quantity</label><br><input type="number" id="quantity" name="quantity" min="1" max="10" value="1" required></p>
+          <button type="submit">Review order</button>
+          <button type="reset">Clear</button>
+        </fieldset>
+      </form>
+      <p id="checkout-message">Enter your details to review your order.</p>
+    </section>
+
+    <section id="account"><h2>Account</h2><p>Enter your contact details when you are ready to place an order.</p></section>
+    <section id="seller"><h2>Seller information</h2><p>Learn more about selling products through Flipkart.</p></section>
   </main>
-  </main>
+
+  <footer>
+    <p>Questions? <a href="mailto:help@example.com">Contact customer support</a></p>
+    <p>&copy; 2026 Flipkart</p>
+  </footer>
 </body>
 </html>
