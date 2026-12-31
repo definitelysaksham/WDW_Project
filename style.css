@@ -15,3 +15,17 @@
     main { max-width: 1200px; margin: auto; padding: 18px; }
     .banner { padding: 24px; margin-bottom: 18px; background: #eaf2ff; border-left: 6px solid #2874f0; }
     .banner h1 { margin: 0 0 8px; }
+
+    .product-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .product-card { padding: 14px; border: 1px solid #ddd; background: white; }
+    .product-picture { display: grid; place-items: center; height: 130px; background: #f5f7fa; font-size: 56px; }
+    .product-card h3 { margin-bottom: 4px; }
+    .product-card strong { color: #137333; }
+    .product-card del { margin-left: 8px; color: #666; }
+    .product-card > a { display: inline-block; padding: 8px 12px; background: #ffdf00; color: #222; text-decoration: none; }
+    section { scroll-margin-top: 16px; }
+    #cart, #checkout, #account, #seller { margin-top: 30px; padding: 16px; background: #f5f7fa; }
+    fieldset { max-width: 560px; }
+    #checkout input, #checkout select { width: min(100%, 360px); }
+    footer { padding: 18px 5%; background: #172b4d; color: white; }
+    footer a { color: white; }
